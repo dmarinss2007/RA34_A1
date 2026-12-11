@@ -1,0 +1,24 @@
+{
+  "name": "ra34_a1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+"scripts": {
+    "test": "jest"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dmarinss2007/RA34_A1.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dmarinss2007/RA34_A1/issues"
+  },
+  "homepage": "https://github.com/dmarinss2007/RA34_A1#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
